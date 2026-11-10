@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- Uma folha: metade escura + metade clara, com nervura central -->
+    <g id="leaf">
+      <path d="M50 8 C68 12 74 30 62 44 C58 48 54 49 50 48 Z" fill="#7CC243"/>
+      <path d="M50 8 C34 14 30 32 42 44 C45 47 48 48 50 48 Z" fill="#159A2B"/>
+      <path d="M50 12 C52 24 52 36 50 47" stroke="#C9E8A8" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- Seta curva clara entre as folhas -->
+    <g id="arrow">
+      <path d="M66 26 A30 30 0 0 1 80 52" stroke="#B7E39A" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+      <path d="M74 50 L80 56 L84 47" stroke="#B7E39A" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    </g>
+  </defs>
+  <g>
+    <use href="#leaf" transform="rotate(0 50 54)"/>
+    <use href="#leaf" transform="rotate(120 50 54)"/>
+    <use href="#leaf" transform="rotate(240 50 54)"/>
+    <use href="#arrow" transform="rotate(0 50 54)"/>
+    <use href="#arrow" transform="rotate(120 50 54)"/>
+    <use href="#arrow" transform="rotate(240 50 54)"/>
+  </g>
+</svg>

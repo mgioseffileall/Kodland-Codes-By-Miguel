@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meus cards</title>
+</head>
+<body>
+    <h1>Meus cards</h1>
+    <p><a href="/form_create">+ Criar novo card</a></p>
+
+    {% for card in cards %}
+        <div>
+            <h2><a href="/card/{{ card.id }}">{{ card.title }}</a></h2>
+            <h3>{{ card.subtitle }}</h3>
+        </div>
+        <hr>
+    {% else %}
+        <p>Nenhum card ainda.</p>
+    {% endfor %}
+</body>
+</html>
